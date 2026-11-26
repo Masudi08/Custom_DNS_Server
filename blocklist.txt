@@ -1,0 +1,4 @@
+#Local DNS  Sinkhole blocklist
+douubleclick.net
+ads.example.com
+telemetry.tracker.test

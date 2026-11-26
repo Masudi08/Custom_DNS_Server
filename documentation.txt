@@ -1,0 +1,10 @@
+I will build a custom Authoritative DNS Server & Caching resolver(RFC 1035) in python.
+This will demonstrate raw binary packet parsing,bit masking, and label compression-and you can query it with real linux tool like nslookup and dig.
+
+Every message will be transported over UDP (standard port 53 0r 5353 so you dont need sudo)uses a fixed 12-byte header followed by variable-length sections.
+
+I will build this in two stages:
+    1.Core Authoritative DNS Server: Unpacks the 12-byte header, decodes length-fixed domain labels(QNAME),resolves local zones(A and TXT records
+    from zones.json), and forwards unknown queries upstream to 1.1.1.1.53(Cloudflare DNS)
+    2.TTL-Aware Caching & Domain Sinkhole/Ad-blocker: Adds an in-memory cache that tracks real TTL countdowns,rewrites cached responses with 
+    matching Transaction IDs, and Sinkholes blocked domains(blocklist.txt) to 0.0.0.0

@@ -1,0 +1,12 @@
+{
+    "A":{
+        "router.isp.local":"192.168.88.1",
+        "olt.isp.local":"192.168.88.2",
+        "campusmarket.local":"127.0.0.1",
+        "alphabetrium.local":"127.0.0.1"
+    },
+    "TXT":{
+        "router.isp.local":"MikroTik RB951Ui-2HnD Core Gateway",
+        "alphabetrium.local":"Alphabetrium Digital Solutions Local Dev"
+    }
+}
